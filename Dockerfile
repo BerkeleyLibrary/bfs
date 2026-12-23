@@ -9,7 +9,7 @@ RUN groupadd -g 40054 alma && \
 
 # Install packages common to dev/prod
 RUN apt-get -y update -qq && \
-    gem install bundler --version 4.0.15
+    gem install bundler --version 4.1.3
 
 # Ignore the system's platform and only install native Ruby versions
 ENV BUNDLE_FORCE_RUBY_PLATFORM=true
